@@ -1,0 +1,2738 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1533</width>
+    <height>950</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#cancelBtn { /* تأكدي إن الـ objectName بتاع الزرار هو cancelBtn، أو حطيه من غير # */
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #e65c5c, stop:1 #c9302c);
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 13px;
+    border: 1px solid #a82723;
+}
+
+#cancelBtn:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #ea7878, stop:1 #ad2825);
+}
+
+#cancelBtn:pressed {
+    background: #8f1e1b;
+}
+
+QPushButton {
+    background-color: #0f172a;   /* دارك */
+    color: #d4af37;              /* ذهبي */
+    border-radius: 12px;
+    padding: 8px 18px;
+    font-weight: 600;
+    border: 2px solid #d4af37;
+}
+
+/* Hover */
+QPushButton:hover {
+    background-color: #d4af37;
+    color: #0f172a;
+}
+
+/* Click */
+QPushButton:pressed {
+    background-color: #b8962e;
+}
+
+/* Disabled */
+QPushButton:disabled {
+    background-color: #e5e5e5;
+    color: #999;
+    border: 2px solid #ccc;
+}
+QPushButton {
+    background-color: #1f2937;   /* دارك */
+    color: #d4af37;              /* دهبي */
+    border-radius: 12px;
+    padding: 8px 20px;
+    font-weight: 600;
+    border: 2px solid #d4af37;
+}
+
+/* Hover */
+QPushButton:hover {
+    background-color: #d4af37;
+    color: #1f2937;
+}
+
+/* Click */
+QPushButton:pressed {
+    background-color: #b8962e;
+}
+
+/* Disabled */
+QPushButton:disabled {
+    background-color: #e5e5e5;
+    color: #999;
+    border: 2px solid #ccc;
+}
+QPushButton#btnDelete {
+    border: 2px solid #e74c3c; /* بس الإطار أحمر خفيف */
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">background-color: #F4EFE6;</string>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <property name="minimumSize">
+       <size>
+        <width>170</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="font">
+       <font>
+        <family>Times New Roman</family>
+        <pointsize>11</pointsize>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    color: #c8a261; /* اللون الذهبي */
+    font-weight: bold;
+    font-size: 14px;
+    background: transparent;
+    padding: 6px;
+}
+color: #d4af37;
+font-size: 25px;
+font-weight: 600;
+font-family: &quot;Times New Roman&quot;;
+
+QFrame#smartFrame QLabel {
+    color: #2c3e50;   /* كحلي شيك */
+    font-size: 14px;
+}</string>
+      </property>
+      <property name="currentIndex">
+       <number>2</number>
+      </property>
+      <widget class="QWidget" name="page">
+       <widget class="QLabel" name="bgLabel">
+        <property name="geometry">
+         <rect>
+          <x>-20</x>
+          <y>-50</y>
+          <width>1591</width>
+          <height>951</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>TextLabel</string>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QProgressBar" name="progressBar">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>740</y>
+          <width>1421</width>
+          <height>23</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QProgressBar {
+    border: none;
+    background-color: #1E2A38;
+    height: 12px;
+    border-radius: 6px;
+}
+
+QProgressBar::chunk {
+    background-color: #C8A96A;
+    border-radius: 6px;
+}
+
+QProgressBar {
+    border: 2px solid #d4af37;   /* دهبي */
+    border-radius: 10px;
+    background-color: #111827;   /* أسود غامق */
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+QProgressBar::chunk {
+    background-color: #d4af37;   /* الجزء المتحرك دهبي */
+    border-radius: 8px;
+}</string>
+        </property>
+        <property name="value">
+         <number>0</number>
+        </property>
+        <property name="textVisible">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="page_login">
+       <property name="styleSheet">
+        <string notr="true">background-color: #F4EFE6;</string>
+       </property>
+       <widget class="QFrame" name="loginFrame">
+        <property name="geometry">
+         <rect>
+          <x>370</x>
+          <y>190</y>
+          <width>521</width>
+          <height>471</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QFrame {
+    background-color:#121212;
+    border-radius: 20px;
+    border: 2px solid #C8A96A;
+}
+
+
+
+/* الإطار الخارجي - لون رمادي فاتح أو أبيض أنيق */
+
+#loginTitleLabel {
+    color: #2c2c2c;
+    font-size: 18px;
+    font-weight: bold;
+    padding-bottom: 8px;
+}
+
+/* إلغاء الخط الذهبي تماماً */
+#line {
+    background-color: transparent;
+    max-height: 0px;
+}
+</string>
+        </property>
+        <property name="frameShape">
+         <enum>QFrame::Shape::StyledPanel</enum>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Shadow::Raised</enum>
+        </property>
+        <widget class="QLabel" name="label">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>30</y>
+           <width>101</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">#loginTitleLabel {
+    color: #1a1f26;
+    font-size: 22px;
+    font-weight: bold;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #b58d3e; /* خط ذهبي أنيق تحت العنوان */
+}
+</string>
+         </property>
+         <property name="text">
+          <string>Login Page</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="usernameEdit">
+         <property name="geometry">
+          <rect>
+           <x>40</x>
+           <y>123</y>
+           <width>451</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    /* لون الخلفية بيج فاتح وهادي */
+    background-color: #F5F5DC; 
+    
+    /* لون الخط (رمادي غامق أو بني محروق يليق مع البيج) */
+    color: #4A4A4A; 
+    
+    /* إطار ذهبي بسيط عشان يماشي لوجو الفندق */
+    border: 1px solid #D4AF37; 
+    border-radius: 10px;
+
+    /* هنا بنتحكم في الفاصل: خليه 5px عشان النص يبدأ من الأول تقريباً */
+    padding-left: 5px; 
+    
+    font-size: 14px;
+    font-family: &quot;Segoe UI&quot;;
+}
+
+
+</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="placeholderText">
+          <string>👤Username</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="passwordEdit">
+         <property name="geometry">
+          <rect>
+           <x>40</x>
+           <y>220</y>
+           <width>451</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    /* لون الخلفية بيج فاتح وهادي */
+    background-color: #F5F5DC; 
+    
+    /* لون الخط (رمادي غامق أو بني محروق يليق مع البيج) */
+    color: #4A4A4A; 
+    
+    /* إطار ذهبي بسيط عشان يماشي لوجو الفندق */
+    border: 1px solid #D4AF37; 
+    border-radius: 10px;
+
+    /* هنا بنتحكم في الفاصل: خليه 5px عشان النص يبدأ من الأول تقريباً */
+    padding-left: 5px; 
+    
+    font-size: 14px;
+    font-family: &quot;Segoe UI&quot;;
+}
+
+
+
+
+
+/* لون النص التوضيحي (Placeholder) */
+</string>
+         </property>
+         <property name="placeholderText">
+          <string>🔒Password</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="loginBtn">
+         <property name="geometry">
+          <rect>
+           <x>210</x>
+           <y>360</y>
+           <width>90</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #C8A96A;
+    color: black;
+    border-radius: 18px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #E0C184;
+}
+
+
+
+</string>
+         </property>
+         <property name="text">
+          <string>Login</string>
+         </property>
+        </widget>
+       </widget>
+       <widget class="QLabel" name="label_2">
+        <property name="geometry">
+         <rect>
+          <x>530</x>
+          <y>40</y>
+          <width>91</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>-1</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+
+font-size: 22px;
+font-weight: bold;
+color: #0F1C2E;</string>
+        </property>
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hotel &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="logoLabel">
+        <property name="geometry">
+         <rect>
+          <x>410</x>
+          <y>30</y>
+          <width>181</width>
+          <height>101</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">#logoLabel {
+    color: #f1d27d; /* اللون الذهبي */
+    font-size: 32px; /* تكبير الحجم ليكون واضحاً وبارزاً */
+    background: transparent;
+    border: none;
+    qproperty-alignment: 'AlignHCenter | AlignVCenter'; /* توسيط الرمز تماماً */
+}</string>
+        </property>
+        <property name="text">
+         <string>🏨</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_41">
+        <property name="geometry">
+         <rect>
+          <x>540</x>
+          <y>80</y>
+          <width>231</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>-1</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 22px;
+font-weight: bold;
+color: #0F1C2E;</string>
+        </property>
+        <property name="text">
+         <string>Reservation System</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_14">
+        <property name="geometry">
+         <rect>
+          <x>580</x>
+          <y>120</y>
+          <width>281</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>⭐⭐⭐⭐⭐</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="page_3">
+       <property name="styleSheet">
+        <string notr="true">
+
+QGroupBox {
+    background-color: #f8f5f0;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* عنوان السيكشن */
+QLabel#titleLabel {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e2a38;
+}
+
+/* الأيقونة */
+QLabel#customerIcon {
+    min-width: 24px;
+    min-height: 24px;
+}
+
+/* الـ Labels */
+QLabel {
+    color: #333;
+    font-weight: bold;
+}
+
+/* الـ Inputs */
+QLineEdit {
+    color: black;
+    background-color: white;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* placeholder */
+QLineEdit::placeholder {
+    color: #888;
+}
+
+/* الزرار */
+QPushButton {
+    background-color: #d4af37;
+    color: black;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+    min-width: 150px;
+}
+
+QPushButton:hover {
+    background-color: #c49b2e;
+}</string>
+       </property>
+       <widget class="QFrame" name="customerCard">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>0</y>
+          <width>391</width>
+          <height>391</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>170</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QFrame#customerCard {
+    background-color: #f8f5ef;
+    border: 1.5px solid #be995d;
+    border-radius: 20px;
+    padding: 12px;
+}</string>
+        </property>
+        <widget class="QLineEdit" name="nameEdit">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>100</y>
+           <width>331</width>
+           <height>28</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 6px;
+    color: #111827;
+}
+
+QLineEdit:focus {
+    border: 1px solid #d4af37;
+}
+
+</string>
+         </property>
+         <property name="placeholderText">
+          <string>Enter name</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="phoneEdit">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>180</y>
+           <width>331</width>
+           <height>28</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 6px;
+    color: #111827;
+}
+
+QLineEdit:focus {
+    border: 1px solid #d4af37;
+}</string>
+         </property>
+         <property name="maxLength">
+          <number>11</number>
+         </property>
+         <property name="placeholderText">
+          <string>Enter Phone</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="emailEdit">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>260</y>
+           <width>331</width>
+           <height>28</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 6px;
+    color: #111827;
+}
+
+QLineEdit:focus {
+    border: 1px solid #d4af37;
+}
+</string>
+         </property>
+         <property name="placeholderText">
+          <string>Enter email</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="addCustomerBtn">
+         <property name="geometry">
+          <rect>
+           <x>60</x>
+           <y>330</y>
+           <width>241</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #facc15,
+        stop:1 #d4af37
+    );
+    border-radius: 10px;
+    padding: 8px;
+    font-weight: bold;
+    color: black;
+}
+
+QPushButton:hover {
+    background: #fbbf24;
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>Add Reservation</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_3">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>70</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">
+
+color: #1e293b;
+font-size: 13px;</string>
+         </property>
+         <property name="text">
+          <string>👤 Customer Name</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_4">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>150</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">color: #1e293b;
+font-size: 13px;</string>
+         </property>
+         <property name="text">
+          <string>📞 Phone Number</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_5">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>230</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">color: #1e293b;
+font-size: 13px;
+
+</string>
+         </property>
+         <property name="text">
+          <string>✉️ Email</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_42">
+         <property name="geometry">
+          <rect>
+           <x>100</x>
+           <y>260</y>
+           <width>111</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>@gmail.com</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_37">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>391</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Times New Roman</family>
+           <pointsize>-1</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">#label_37 {
+    background-color: #111;
+    color: #f5c542;
+    font-weight: bold;
+    padding: 10px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+QLabel {
+    color: #c8a261; /* اللون الذهبي */
+    font-weight: bold;
+    font-size: 16px;
+    background: transparent;
+    padding: 6px;
+}
+</string>
+         </property>
+         <property name="text">
+          <string>👤Customer Information</string>
+         </property>
+        </widget>
+       </widget>
+       <widget class="QFrame" name="reservationFrame">
+        <property name="geometry">
+         <rect>
+          <x>440</x>
+          <y>0</y>
+          <width>491</width>
+          <height>561</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>170</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="font">
+         <font>
+          <pointsize>8</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QFrame#reservationFrame {
+    background-color: #f8f5ef;
+    border: 1.5px solid #be995d;
+    border-radius: 20px;
+    padding: 12px;
+}</string>
+        </property>
+        <widget class="QLabel" name="label_7">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>90</y>
+           <width>170</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #000000; /* اللون الأسود الصريح */
+    font-weight: bold; /* عشان يكون واضح ومقروء */
+    font-size: 13px;
+    background: transparent;
+}</string>
+         </property>
+         <property name="text">
+          <string>🛏️  Room Type</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_8">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>150</y>
+           <width>170</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #000000; /* اللون الأسود الصريح */
+    font-weight: bold; /* عشان يكون واضح ومقروء */
+    font-size: 13px;
+    background: transparent;
+}</string>
+         </property>
+         <property name="text">
+          <string>👑 Room Class</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="checkInEdit_2">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>200</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #000000; /* اللون الأسود الصريح */
+    font-weight: bold; /* عشان يكون واضح ومقروء */
+    font-size: 13px;
+    background: transparent;
+}</string>
+         </property>
+         <property name="text">
+          <string>🗓️ Check-In Date</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="checkOutEdit_2">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>250</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #000000; /* اللون الأسود الصريح */
+    font-weight: bold; /* عشان يكون واضح ومقروء */
+    font-size: 13px;
+    background: transparent;
+}</string>
+         </property>
+         <property name="text">
+          <string>🗓️ Check-Out Date</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_11">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>310</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #000000; /* اللون الأسود الصريح */
+    font-weight: bold; /* عشان يكون واضح ومقروء */
+    font-size: 13px;
+    background: transparent;
+}</string>
+         </property>
+         <property name="text">
+          <string>👤 Number of Guests</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_12">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>360</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #000000; /* اللون الأسود الصريح */
+    font-weight: bold; /* عشان يكون واضح ومقروء */
+    font-size: 13px;
+    background: transparent;
+}</string>
+         </property>
+         <property name="text">
+          <string>💼 Number of Days</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_13">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>410</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #000000; /* اللون الأسود الصريح */
+    font-weight: bold; /* عشان يكون واضح ومقروء */
+    font-size: 13px;
+    background: transparent;
+}</string>
+         </property>
+         <property name="text">
+          <string>💰 Payment Method</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="cancelBtn">
+         <property name="geometry">
+          <rect>
+           <x>250</x>
+           <y>510</y>
+           <width>211</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>184</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: transparent;
+    border: 1px solid #c8a261; /* الإطار الذهبي الفاخر */
+    border-radius: 6px;
+    color: #c8a261; /* لون النص الذهبي */
+    font-weight: bold;
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+QPushButton:hover {
+    background-color: rgba(200, 162, 97, 0.1); /* تفتيح بسيط عند مرور الماوس */
+    border: 1px solid #d9b876;
+}
+
+QPushButton:pressed {
+    background-color: rgba(200, 162, 97, 0.2);
+}</string>
+         </property>
+         <property name="text">
+          <string>Cancel Booking</string>
+         </property>
+        </widget>
+        <widget class="QComboBox" name="roomTypeCombo">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>80</y>
+           <width>281</width>
+           <height>39</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    color: #000000;                /* لون الكتابة أسود */
+    background-color: #f9f6f1;     /* خلفية فاتحة */
+    border: 1px solid #dcd3c5;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView {
+    color: #000000;
+    background-color: #ffffff;
+}</string>
+         </property>
+        </widget>
+        <widget class="QComboBox" name="roomClassCombo">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>140</y>
+           <width>281</width>
+           <height>39</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    color: #000000;                /* لون الكتابة أسود */
+    background-color: #f9f6f1;     /* خلفية فاتحة */
+    border: 1px solid #dcd3c5;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView {
+    color: #000000;
+    background-color: #ffffff;
+}</string>
+         </property>
+        </widget>
+        <widget class="QSpinBox" name="guestsSpin">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>300</y>
+           <width>175</width>
+           <height>39</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    color: #000000;                /* لون الكتابة أسود */
+    background-color: #f9f6f1;     /* خلفية فاتحة */
+    border: 1px solid #dcd3c5;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView {
+    color: #000000;
+    background-color: #ffffff;
+}</string>
+         </property>
+        </widget>
+        <widget class="QSpinBox" name="daysSpin">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>350</y>
+           <width>175</width>
+           <height>39</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    color: #000000;                /* لون الكتابة أسود */
+    background-color: #f9f6f1;     /* خلفية فاتحة */
+    border: 1px solid #dcd3c5;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView {
+    color: #000000;
+    background-color: #ffffff;
+}</string>
+         </property>
+        </widget>
+        <widget class="QDateEdit" name="checkInEdit">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>200</y>
+           <width>281</width>
+           <height>39</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    color: #000000;                /* لون الكتابة أسود */
+    background-color: #f9f6f1;     /* خلفية فاتحة */
+    border: 1px solid #dcd3c5;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView {
+    color: #000000;
+    background-color: #ffffff;
+}</string>
+         </property>
+         <property name="dateTime">
+          <datetime>
+           <hour>12</hour>
+           <minute>0</minute>
+           <second>0</second>
+           <year>2026</year>
+           <month>1</month>
+           <day>5</day>
+          </datetime>
+         </property>
+         <property name="calendarPopup">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <widget class="QDateEdit" name="checkOutEdit">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>250</y>
+           <width>281</width>
+           <height>39</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    color: #000000;                /* لون الكتابة أسود */
+    background-color: #f9f6f1;     /* خلفية فاتحة */
+    border: 1px solid #dcd3c5;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView {
+    color: #000000;
+    background-color: #ffffff;
+}</string>
+         </property>
+         <property name="dateTime">
+          <datetime>
+           <hour>12</hour>
+           <minute>0</minute>
+           <second>0</second>
+           <year>2026</year>
+           <month>1</month>
+           <day>6</day>
+          </datetime>
+         </property>
+        </widget>
+        <widget class="QComboBox" name="paymentCombo">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>400</y>
+           <width>281</width>
+           <height>39</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    color: #000000;                /* لون الكتابة أسود */
+    background-color: #f9f6f1;     /* خلفية فاتحة */
+    border: 1px solid #dcd3c5;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView {
+    color: #000000;
+    background-color: #ffffff;
+}</string>
+         </property>
+        </widget>
+        <widget class="QFrame" name="frame">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>491</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QFrame#frame {
+    background-color: #111111;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <widget class="QLabel" name="label_38">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>-10</y>
+            <width>471</width>
+            <height>61</height>
+           </rect>
+          </property>
+          <property name="font">
+           <font>
+            <family>Times New Roman</family>
+            <pointsize>-1</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">
+#label_38 {
+    background-color: #111;
+    color: #f5c542;
+    font-weight: bold;
+    padding: 10px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+QLabel {
+    color: #c8a261; /* اللون الذهبي */
+    font-weight: bold;
+    font-size: 16px;
+    background: transparent;
+    padding: 6px;
+}</string>
+          </property>
+          <property name="text">
+           <string>🗓️Reservation Details</string>
+          </property>
+         </widget>
+        </widget>
+        <widget class="QLabel" name="label_10">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>460</y>
+           <width>111</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>🏷️ Status</string>
+         </property>
+        </widget>
+        <widget class="QComboBox" name="statusCombo">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>450</y>
+           <width>281</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    color: #000000;                /* لون الكتابة أسود */
+    background-color: #f9f6f1;     /* خلفية فاتحة */
+    border: 1px solid #dcd3c5;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QComboBox QAbstractItemView {
+    color: #000000;
+    background-color: #ffffff;
+}</string>
+         </property>
+         <item>
+          <property name="text">
+           <string>Pending</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Confirmed</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Checked-in</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Cancelled</string>
+          </property>
+         </item>
+        </widget>
+        <widget class="QPushButton" name="addReservationBtn">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>510</y>
+           <width>211</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: #111;
+color: #f5c542;
+border-radius: 10px;
+padding: 8px; 
+
+QPushButton {
+    background-color: #0d1117; /* خلفية داكنة جداً / سوداء */
+    border: 1px solid #c8a261; /* إطار ذهبي رقيق */
+    border-radius: 6px;
+    color: #c8a261; /* لون النص الذهبي */
+    font-weight: bold;
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+QPushButton:hover {
+    background-color: rgba(200, 162, 97, 0.15); /* إضاءة ذهبية خفيفة عند مرور الماوس */
+    border: 1px solid #d9b876;
+}
+
+QPushButton:pressed {
+    background-color: rgba(200, 162, 97, 0.25);
+}</string>
+         </property>
+         <property name="text">
+          <string>Add Reservation</string>
+         </property>
+        </widget>
+       </widget>
+       <widget class="QFrame" name="paymentCombo_2">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>400</y>
+          <width>391</width>
+          <height>361</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>170</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QFrame#paymentCombo_2 {
+    background-color: #f8f5ef;
+    border: 1.5px solid #be995d;
+    border-radius: 20px;
+    padding: 12px;
+}</string>
+        </property>
+        <property name="frameShape">
+         <enum>QFrame::Shape::StyledPanel</enum>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Shadow::Raised</enum>
+        </property>
+        <widget class="QLabel" name="label_34">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>140</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Payment Method</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="calcCostBtn">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>260</y>
+           <width>251</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>174</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: #0f172a;
+color: #d4af37;
+border-radius: 14px;
+padding: 10px;
+font-weight: bold;
+
+
+
+
+
+QPushButton {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #facc15,
+        stop:1 #d4af37
+    );
+    border-radius: 10px;
+    padding: 8px;
+    font-weight: bold;
+    color: black;
+}
+
+QPushButton:hover {
+    background: #fbbf24;
+}
+
+</string>
+         </property>
+         <property name="text">
+          <string>Calculate Cost</string>
+         </property>
+        </widget>
+        <widget class="QDateEdit" name="checkOutDate_2">
+         <property name="geometry">
+          <rect>
+           <x>120</x>
+           <y>90</y>
+           <width>191</width>
+           <height>29</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">
+
+QDateEdit {
+    background-color: white;
+    color: #2c3e50;   /* 👈 يخلي الأرقام واضحة */
+    border: 1px solid #be995d;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+/* الكاليندر اللي بيفتح */
+QDateEdit QCalendarWidget QWidget {
+    background-color: white;
+    color: #2c3e50;
+}
+
+/* الأرقام جوه الكاليندر */
+QDateEdit QCalendarWidget QAbstractItemView {
+    selection-background-color: #d4af37; /* دهبي */
+    selection-color: black;
+    color: #2c3e50;   /* 👈 أهم سطر */
+    font-weight: bold;
+}
+
+/* الهيدر (الشهر والسهم) */
+QDateEdit QCalendarWidget QToolButton {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* البار اللي فوق */
+QDateEdit QCalendarWidget QWidget#qt_calendar_navigationbar {
+    background-color: #1f2937;
+}</string>
+         </property>
+         <property name="dateTime">
+          <datetime>
+           <hour>20</hour>
+           <minute>0</minute>
+           <second>0</second>
+           <year>2026</year>
+           <month>1</month>
+           <day>6</day>
+          </datetime>
+         </property>
+         <property name="calendarPopup">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QDateEdit" name="checkInDate_2">
+         <property name="geometry">
+          <rect>
+           <x>120</x>
+           <y>50</y>
+           <width>191</width>
+           <height>29</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QDateEdit {
+    background-color: white;
+    color: #2c3e50;   /* 👈 يخلي الأرقام واضحة */
+    border: 1px solid #be995d;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+/* الكاليندر اللي بيفتح */
+QDateEdit QCalendarWidget QWidget {
+    background-color: white;
+    color: #2c3e50;
+}
+
+/* الأرقام جوه الكاليندر */
+QDateEdit QCalendarWidget QAbstractItemView {
+    selection-background-color: #d4af37; /* دهبي */
+    selection-color: black;
+    color: #2c3e50;   /* 👈 أهم سطر */
+    font-weight: bold;
+}
+
+/* الهيدر (الشهر والسهم) */
+QDateEdit QCalendarWidget QToolButton {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* البار اللي فوق */
+QDateEdit QCalendarWidget QWidget#qt_calendar_navigationbar {
+    background-color: #1f2937;
+}</string>
+         </property>
+         <property name="dateTime">
+          <datetime>
+           <hour>20</hour>
+           <minute>0</minute>
+           <second>0</second>
+           <year>2026</year>
+           <month>1</month>
+           <day>5</day>
+          </datetime>
+         </property>
+         <property name="calendarPopup">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QLabel" name="checkInLabel">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>50</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Check-in Date:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;d</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="checkOutLabel">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>90</y>
+           <width>175</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Check-out Date:</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="cashBtn">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>180</y>
+           <width>174</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>174</width>
+           <height>40</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #fdfaf4;
+    border: 1.5px solid #be995d;
+    border-radius: 14px;
+    padding: 10px;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* لما يتداس */
+QPushButton:checked {
+    background-color: #0f172a;
+    color: #d4af37;
+    border: 1.5px solid #d4af37;
+}
+
+/* Hover */
+QPushButton:hover {
+    background-color: #be995d;
+    color: white;
+}
+
+
+background-color: #f8f5ef;
+border: 1.5px solid #be995d;
+border-radius: 12px;
+padding: 8px;
+color: #2c3e50;
+font-weight: bold;
+
+QPushButton {
+    background-color: #f8f5ef;
+    border: 1.5px solid #be995d;
+    border-radius: 12px;
+    padding: 8px;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+QPushButton:checked {
+    background-color: #0f172a;
+    color: #d4af37;
+    border: 1.5px solid #d4af37;
+}</string>
+         </property>
+         <property name="text">
+          <string>💵 Cash</string>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="cardBtn">
+         <property name="geometry">
+          <rect>
+           <x>210</x>
+           <y>180</y>
+           <width>174</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>174</width>
+           <height>40</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #fdfaf4;
+    border: 1.5px solid #be995d;
+    border-radius: 14px;
+    padding: 10px;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* لما يتداس */
+QPushButton:checked {
+    background-color: #0f172a;
+    color: #d4af37;
+    border: 1.5px solid #d4af37;
+}
+
+/* Hover */
+QPushButton:hover {
+    background-color: #be995d;
+    color: white;
+}</string>
+         </property>
+         <property name="text">
+          <string>💳 Credit Card</string>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QLabel" name="datesHeaderLabel">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>391</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>170</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="font">
+          <font>
+           <family>Times New Roman</family>
+           <pointsize>-1</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">#datesHeaderLabel {
+    background-color: #111;
+    color: #f5c542;
+    font-weight: bold;
+    padding: 10px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+QLabel {
+    color: #c8a261; /* اللون الذهبي */
+    font-weight: bold;
+    font-size: 16px;
+    background: transparent;
+    padding: 6px;
+}
+</string>
+         </property>
+         <property name="text">
+          <string>🗓️ Dates &amp; Payment</string>
+         </property>
+        </widget>
+       </widget>
+       <widget class="QFrame" name="summaryContainer">
+        <property name="geometry">
+         <rect>
+          <x>540</x>
+          <y>590</y>
+          <width>541</width>
+          <height>171</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* تنسيق البطاقات (الخلفية والحدود) */
+QFrame#cardTotal, QFrame#cardAvailable, QFrame#cardCheckins {
+    background-color: #ffffff;
+    border: 2px solid #D4AF37; /* اللون الذهبي الخاص بمشروعك */
+    border-radius: 15px;
+    margin: 5px;
+}
+
+/* تنسيق الأرقام الكبيرة */
+QLabel#numTotal, QLabel#numAvailable, QLabel#numCheckins {
+    color: #333333;
+    font-size: 26px;
+    font-weight: bold;
+    qproperty-alignment: 'AlignCenter';
+}
+
+/* تنسيق نصوص الوصف */
+QLabel#descTotal, QLabel#descAvailable, QLabel#descCheckins {
+    color: #888888;
+    font-size: 12px;
+    font-weight: normal;
+    qproperty-alignment: 'AlignCenter';
+}
+
+
+QFrame#summaryContainer {
+    background-color: #f8f5ef;
+    border: 1.5px solid #be995d;
+    border-radius: 20px;
+    padding: 12px;
+}</string>
+        </property>
+        <property name="frameShape">
+         <enum>QFrame::Shape::StyledPanel</enum>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Shadow::Raised</enum>
+        </property>
+        <widget class="QFrame" name="cardTotal">
+         <property name="geometry">
+          <rect>
+           <x>30</x>
+           <y>40</y>
+           <width>141</width>
+           <height>101</height>
+          </rect>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <widget class="QLabel" name="iconTotal">
+          <property name="geometry">
+           <rect>
+            <x>40</x>
+            <y>0</y>
+            <width>63</width>
+            <height>41</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>👥</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="label_total">
+          <property name="geometry">
+           <rect>
+            <x>40</x>
+            <y>30</y>
+            <width>63</width>
+            <height>31</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>10</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="descTotal">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>60</y>
+            <width>121</width>
+            <height>31</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>Total Booking</string>
+          </property>
+         </widget>
+        </widget>
+        <widget class="QLabel" name="label_6">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>0</y>
+           <width>171</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>📈Today's Summary</string>
+         </property>
+        </widget>
+        <widget class="QFrame" name="cardCheckins">
+         <property name="geometry">
+          <rect>
+           <x>360</x>
+           <y>40</y>
+           <width>141</width>
+           <height>101</height>
+          </rect>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <widget class="QLabel" name="iconCheckins">
+          <property name="geometry">
+           <rect>
+            <x>40</x>
+            <y>0</y>
+            <width>63</width>
+            <height>41</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>🛎️</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="label_today">
+          <property name="geometry">
+           <rect>
+            <x>40</x>
+            <y>30</y>
+            <width>63</width>
+            <height>41</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>18</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="sescCheckins">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>70</y>
+            <width>131</width>
+            <height>31</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>Check-ins Today</string>
+          </property>
+         </widget>
+        </widget>
+        <widget class="QFrame" name="cardAvailable">
+         <property name="geometry">
+          <rect>
+           <x>190</x>
+           <y>40</y>
+           <width>141</width>
+           <height>101</height>
+          </rect>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <widget class="QLabel" name="iconAvailable">
+          <property name="geometry">
+           <rect>
+            <x>40</x>
+            <y>0</y>
+            <width>63</width>
+            <height>41</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>✅</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="label_available">
+          <property name="geometry">
+           <rect>
+            <x>40</x>
+            <y>30</y>
+            <width>63</width>
+            <height>31</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>40</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="descAvilable">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>60</y>
+            <width>181</width>
+            <height>41</height>
+           </rect>
+          </property>
+          <property name="font">
+           <font>
+            <pointsize>-1</pointsize>
+            <bold>true</bold>
+            <kerning>false</kerning>
+           </font>
+          </property>
+          <property name="text">
+           <string>Available Rooms</string>
+          </property>
+         </widget>
+        </widget>
+       </widget>
+       <widget class="QPushButton" name="btnGoToTable">
+        <property name="geometry">
+         <rect>
+          <x>1340</x>
+          <y>670</y>
+          <width>174</width>
+          <height>71</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+QPushButton {
+    background-color: transparent;
+    color: #d4af37;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    color: white;
+}</string>
+        </property>
+        <property name="text">
+         <string>View Reservations →</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="smartFrame">
+        <property name="geometry">
+         <rect>
+          <x>950</x>
+          <y>0</y>
+          <width>461</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QFrame#smartFrame {
+    background-color: #f8f5ef;
+    border: 1.5px solid #be995d;
+    border-radius: 20px;
+    padding: 12px;
+}</string>
+        </property>
+        <property name="frameShape">
+         <enum>QFrame::Shape::StyledPanel</enum>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Shadow::Raised</enum>
+        </property>
+        <widget class="QLabel" name="smartTitle">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>461</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Times New Roman</family>
+           <pointsize>-1</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel {
+    color: #c8a261; /* اللون الذهبي */
+    font-weight: bold;
+    font-size: 16px;
+    background: transparent;
+    padding: 6px;
+}
+
+
+#smartTitle {
+    background-color: #111;
+    color: #f5c542;
+    font-weight: bold;
+    padding: 10px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}</string>
+         </property>
+         <property name="text">
+          <string>⭐ Smart Room Recommendations</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_9">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>60</y>
+           <width>191</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Budget (per night):&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+        </widget>
+        <widget class="QSpinBox" name="budgetSpin">
+         <property name="geometry">
+          <rect>
+           <x>200</x>
+           <y>60</y>
+           <width>161</width>
+           <height>29</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    color: #000000;   /* 👈 أهم سطر */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+QSpinBox::up-button, QSpinBox::down-button {
+    background-color: #f5f5f5;
+}</string>
+         </property>
+         <property name="minimum">
+          <number>50</number>
+         </property>
+         <property name="maximum">
+          <number>5000</number>
+         </property>
+         <property name="value">
+          <number>200</number>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="suggestBtn">
+         <property name="geometry">
+          <rect>
+           <x>110</x>
+           <y>110</y>
+           <width>174</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: #111;
+color: #f5c542;
+border-radius: 10px;
+padding: 8px;</string>
+         </property>
+         <property name="text">
+          <string>✨ Get Suggestion</string>
+         </property>
+        </widget>
+        <widget class="QFrame" name="bestMatchFrame">
+         <property name="geometry">
+          <rect>
+           <x>29</x>
+           <y>170</y>
+           <width>361</width>
+           <height>151</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QFrame#bestMatchFrame {
+    background-color: #f8f5ef;   /* بيج نفس الثيم */
+    border: 1.5px solid #be995d; /* دهبي */
+    border-radius: 15px;
+    padding: 10px;
+}</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <widget class="QLabel" name="resultTitle">
+          <property name="geometry">
+           <rect>
+            <x>50</x>
+            <y>-10</y>
+            <width>161</width>
+            <height>41</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: #d4af37;   /* دهبي */
+font-weight: bold;
+font-size: 14px;</string>
+          </property>
+          <property name="text">
+           <string>Best Match For You!</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="roomNameLabel">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>10</y>
+            <width>341</width>
+            <height>61</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>---</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="roomDescLabel">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>60</y>
+            <width>341</width>
+            <height>41</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>---</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="priceLabel">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>110</y>
+            <width>331</width>
+            <height>31</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>---</string>
+          </property>
+         </widget>
+        </widget>
+        <widget class="QLabel" name="label_36">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>330</y>
+           <width>441</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>👤 Budget Friendly: Standard Room      From $100/night</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_43">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>410</y>
+           <width>421</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>👨‍👩‍👧 Family Option: Suite Room                From $200/night</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_44">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>450</y>
+           <width>391</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>👑 Luxury Choice: Executive Suite          $400/night</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="longStayLabel">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>370</y>
+           <width>391</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>🏨 Long Stay: 5+ nights                           10% OFF</string>
+         </property>
+        </widget>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="page_2">
+       <widget class="QTableWidget" name="tableReservations">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>30</y>
+          <width>1491</width>
+          <height>721</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* تنسيق الجدول بالكامل */
+QTableWidget {
+    background-color: #ffffff;
+    border: 1px solid #D4AF37; /* الإطار الذهبي */
+    gridline-color: #f0f0f0;
+    border-radius: 10px;
+    selection-background-color: #D4AF37; /* لون التحديد ذهبي */
+    color: #333333;
+}
+
+/* تنسيق العناوين (Header) */
+QHeaderView::section {
+    background-color: #D4AF37;
+    color: white;
+    padding: 5px;
+    font-weight: bold;
+    border: none;
+}
+
+QTableWidget {
+    background-color: #f8f8f8;
+    border: none;
+    gridline-color: #dcdcdc;
+    font-size: 14px;
+    alternate-background-color: #f2f2f2;
+}
+
+QHeaderView::section {
+    background-color: #1f2937;
+    color: white;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+QTableWidget::item {
+    padding: 8px;
+}
+
+QTableWidget::item:selected {
+    background-color: #d4af37;
+    color: black;
+}
+
+QTableWidget::item:hover {
+    background-color: #f1f1f1;
+}</string>
+        </property>
+        <property name="alternatingRowColors">
+         <bool>true</bool>
+        </property>
+        <property name="selectionBehavior">
+         <enum>QAbstractItemView::SelectionBehavior::SelectItems</enum>
+        </property>
+        <column>
+         <property name="text">
+          <string>ID</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Name</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Room Type</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Room Class</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Room No.</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Guests</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Days</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Check-in</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Check-out</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Payment</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Cost</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Status</string>
+         </property>
+        </column>
+       </widget>
+       <widget class="QPushButton" name="btnDelete">
+        <property name="geometry">
+         <rect>
+          <x>40</x>
+          <y>710</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* زرار الحذف (الأحمر) */
+QPushButton#btnDelete {
+    background-color: #c0392b;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-weight: bold;
+}
+
+/* زرار حفظ البيانات (الذهبي) */
+QPushButton#btnSave {
+    background-color: #d4af37;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-weight: bold;
+}
+
+/* زرار عرض الغرف (أبيض بإطار ذهبي) */
+QPushButton#btnShowAvailable {
+    background-color: white;
+    color: #333;
+    border: 1px solid #d4af37;
+    border-radius: 5px;
+    padding: 5px 15px;
+}</string>
+        </property>
+        <property name="text">
+         <string>🗑️ Delete Reservation</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnSave">
+        <property name="geometry">
+         <rect>
+          <x>480</x>
+          <y>710</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* زرار الحذف (الأحمر) */
+QPushButton#btnDelete {
+    background-color: #c0392b;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-weight: bold;
+}
+
+/* زرار حفظ البيانات (الذهبي) */
+QPushButton#btnSave {
+    background-color: #d4af37;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-weight: bold;
+}
+
+/* زرار عرض الغرف (أبيض بإطار ذهبي) */
+QPushButton#btnShowAvailable {
+    background-color: white;
+    color: #333;
+    border: 1px solid #d4af37;
+    border-radius: 5px;
+    padding: 5px 15px;
+}</string>
+        </property>
+        <property name="text">
+         <string>💾 Save Data</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnExport">
+        <property name="geometry">
+         <rect>
+          <x>1270</x>
+          <y>710</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton#btnExport {
+    background-color: white;
+    color: #333;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-size: 11px;
+}
+
+QPushButton {
+    background-color: #f4f4f4;
+    color: #333;
+    border: 2px solid #d4af37;   /* ذهبي */
+    border-radius: 10px;
+    padding: 6px 14px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #d4af37;   /* ذهبي */
+    color: black;
+}
+
+QPushButton:pressed {
+    background-color: #b8962e;
+}
+
+QPushButton:disabled {
+    background-color: #e0e0e0;
+    color: #aaa;
+    border: 2px solid #ccc;
+}</string>
+        </property>
+        <property name="text">
+         <string>📥 Export to CSV</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnShowRooms">
+        <property name="geometry">
+         <rect>
+          <x>880</x>
+          <y>710</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">/* زرار الحذف (الأحمر) */
+QPushButton#btnDelete {
+    background-color: #c0392b;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-weight: bold;
+}
+
+/* زرار حفظ البيانات (الذهبي) */
+QPushButton#btnSave {
+    background-color: #d4af37;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-weight: bold;
+}
+
+/* زرار عرض الغرف (أبيض بإطار ذهبي) */
+QPushButton#btnShowAvailable {
+    background-color: white;
+    color: #333;
+    border: 1px solid #d4af37;
+    border-radius: 5px;
+    padding: 5px 15px;
+}</string>
+        </property>
+        <property name="text">
+         <string>🛏️ Show Available Rooms</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnBack">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>650</y>
+          <width>101</width>
+          <height>71</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+
+
+QPushButton {
+    background-color: transparent;
+    color: #d4af37;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    color: white;
+}</string>
+        </property>
+        <property name="text">
+         <string>← Back</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1533</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

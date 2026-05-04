@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-4b9d7113b7dcdd4704e3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "HotelReservationSystem0",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "HotelReservationSystem0::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-HotelReservationSystem0-Debug-e90584c0899aafe9084e.json",
+					"name" : "HotelReservationSystem0",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "HotelReservationSystem0_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-HotelReservationSystem0_autogen-Debug-e5970b8bacede75e99cf.json",
+					"name" : "HotelReservationSystem0_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "HotelReservationSystem0_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-HotelReservationSystem0_autogen_timestamp_deps-Debug-7ecb1d0de0213d574024.json",
+					"name" : "HotelReservationSystem0_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/TRAINING ON Qt/HotelReservationSystem0 (5)/HotelReservationSystem0/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+		"source" : "D:/TRAINING ON Qt/HotelReservationSystem0 (5)/HotelReservationSystem0"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

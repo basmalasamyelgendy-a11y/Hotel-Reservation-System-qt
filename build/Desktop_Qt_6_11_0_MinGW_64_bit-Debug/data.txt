@@ -1,0 +1,11 @@
+Ahmed,Single,Standard,2,3,01/05/2026,04/05/2026,Cash,Confirmed
+Sara,Double,Deluxe,2,2,05/05/2026,07/05/2026,Credit Card,Pending
+John,Suite,VIP,4,5,10/05/2026,15/05/2026,Cash,Checked-in
+Mona,Single,Standard,1,1,12/05/2026,13/05/2026,Cash,Confirmed
+Ali,Double,Deluxe,2,4,15/05/2026,19/05/2026,Credit Card,Cancelled
+Omar,Suite,VIP,3,2,20/05/2026,22/05/2026,Cash,Confirmed
+Laila,Single,Standard,1,2,22/05/2026,24/05/2026,Cash,Pending
+Hassan,Double,Deluxe,2,3,25/05/2026,28/05/2026,Credit Card,Checked-in
+Nour,Suite,VIP,5,6,01/06/2026,07/06/2026,Cash,Confirmed
+Khaled,Single,Standard,1,1,10/06/2026,11/06/2026,Cash,Cancelled
+  bbbbbb,Single,Standard,1,3,05/01/2026,08/01/2026,Credit Card,Pending
